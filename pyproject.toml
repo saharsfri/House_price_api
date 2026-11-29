@@ -1,0 +1,18 @@
+[project]
+name = "house-price-api"
+version = "1.0.0"
+description = "A FastAPI service that serves a scikit-learn house price model"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["docs", "*.md"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B008"]

@@ -1,0 +1,9 @@
+services:
+  api:
+    build: .
+    image: house-price-api:latest
+    ports:
+      - "8000:8000"
+    environment:
+      - APP_LOG_LEVEL=INFO
+    restart: unless-stopped

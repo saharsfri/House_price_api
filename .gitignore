@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Tools
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Trained artifacts (re-create with `python -m ml.train`)
+models/*
+!models/.gitkeep
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
